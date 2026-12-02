@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-02T07:50+08:00",
+ "generated": "2026-12-03T00:25+08:00",
  "version": "0.2.0",
  "councils": [
   {
@@ -10,10 +10,10 @@
     {
      "url": "https://my.armadale.wa.gov.au/whats-on/major-events-and-competitions/",
      "method": "html",
-     "score": 9.3,
+     "score": 8.0,
      "signals": {
       "jsonld": 0,
-      "detail_links": 13,
+      "detail_links": 9,
       "dates": 0
      }
     }
@@ -31,11 +31,11 @@
     {
      "url": "https://www.bassendean.wa.gov.au/events/",
      "method": "html",
-     "score": 20.7,
+     "score": 26.0,
      "signals": {
       "jsonld": 0,
-      "detail_links": 8,
-      "dates": 12
+      "detail_links": 16,
+      "dates": 20
      }
     }
    ],
@@ -64,13 +64,23 @@
    "homepage": "https://www.belmont.wa.gov.au",
    "sources": [
     {
+     "url": "https://www.belmont.wa.gov.au/business/business-support/events,-grants-and-awards",
+     "method": "html",
+     "score": 4.0,
+     "signals": {
+      "jsonld": 0,
+      "detail_links": 0,
+      "dates": 6
+     }
+    },
+    {
      "url": "https://www.belmont.wa.gov.au/discover/what-s-happening/events-in-the-city",
      "method": "html",
-     "score": 3.0,
+     "score": 3.7,
      "signals": {
       "jsonld": 0,
       "detail_links": 3,
-      "dates": 0
+      "dates": 2
      }
     }
    ],
@@ -85,22 +95,32 @@
    "homepage": "https://www.cambridge.wa.gov.au",
    "sources": [
     {
-     "url": "https://www.cambridge.wa.gov.au/Discover/Whats-On",
+     "url": "https://www.cambridge.wa.gov.au/Discover/Whats-On/Storytime-at-Cambridge-Library-%5BThursdays%5D",
      "method": "html",
-     "score": 15.7,
+     "score": 16.3,
      "signals": {
       "jsonld": 0,
-      "detail_links": 10,
-      "dates": 10
+      "detail_links": 4,
+      "dates": 93
      }
     },
     {
-     "url": "https://www.cambridge.wa.gov.au/Community/People-in-Our-Community/Young-People/Whats-On",
+     "url": "https://www.cambridge.wa.gov.au/Discover/Whats-On/Baby-Rhymetime-at-Cambridge-Library-%5BFridays%5D",
      "method": "html",
-     "score": 13.3,
+     "score": 16.3,
      "signals": {
       "jsonld": 0,
-      "detail_links": 9,
+      "detail_links": 4,
+      "dates": 93
+     }
+    },
+    {
+     "url": "https://www.cambridge.wa.gov.au/Discover/Whats-On",
+     "method": "html",
+     "score": 16.0,
+     "signals": {
+      "jsonld": 0,
+      "detail_links": 11,
       "dates": 10
      }
     }
@@ -128,11 +148,11 @@
     {
      "url": "https://www.canning.wa.gov.au/things-to-do/events/major-events/",
      "method": "html",
-     "score": 12.0,
+     "score": 10.7,
      "signals": {
       "jsonld": 0,
       "detail_links": 9,
-      "dates": 21
+      "dates": 17
      }
     },
     {
@@ -159,23 +179,33 @@
    "homepage": "https://www.claremont.wa.gov.au",
    "sources": [
     {
-     "url": "https://www.claremont.wa.gov.au/places/bay-view-community-centre/what-s-on-at-the-centre/",
+     "url": "https://www.claremont.wa.gov.au/places/town-centre/what-s-on-in-the-claremont-town-centre/",
      "method": "html",
      "score": 5.0,
      "signals": {
       "jsonld": 0,
-      "detail_links": 3,
-      "dates": 3
+      "detail_links": 1,
+      "dates": 5
      }
     },
     {
-     "url": "https://www.claremont.wa.gov.au/community/community-events/bay-view-community-centre-programs-and-activities/",
+     "url": "https://www.claremont.wa.gov.au/places/bay-view-community-centre/what-s-on-at-the-centre/",
+     "method": "html",
+     "score": 4.7,
+     "signals": {
+      "jsonld": 0,
+      "detail_links": 3,
+      "dates": 2
+     }
+    },
+    {
+     "url": "https://www.claremont.wa.gov.au/places/bay-view-community-centre/library/kids-programs/",
      "method": "html",
      "score": 3.7,
      "signals": {
       "jsonld": 0,
       "detail_links": 0,
-      "dates": 5
+      "dates": 11
      }
     }
    ],
@@ -192,31 +222,31 @@
     {
      "url": "https://www.cockburn.wa.gov.au/Adventure-and-Leisure/What-s-On-cockburn/Choose-your-own-adventure",
      "method": "html",
-     "score": 5.7,
+     "score": 6.0,
      "signals": {
       "jsonld": 0,
       "detail_links": 6,
-      "dates": 2
+      "dates": 3
      }
     },
     {
      "url": "https://www.cockburn.wa.gov.au/Adventure-and-Leisure/What-s-On-cockburn/Spend-time-not-money",
      "method": "html",
-     "score": 5.3,
+     "score": 5.7,
      "signals": {
       "jsonld": 0,
       "detail_links": 5,
-      "dates": 2
+      "dates": 3
      }
     },
     {
      "url": "https://www.cockburn.wa.gov.au/Business-Events-and-Workshops",
      "method": "html",
-     "score": 4.7,
+     "score": 3.7,
      "signals": {
       "jsonld": 0,
       "detail_links": 0,
-      "dates": 8
+      "dates": 5
      }
     }
    ],
@@ -233,11 +263,11 @@
     {
      "url": "https://www.cottesloe.wa.gov.au/events/",
      "method": "html",
-     "score": 15.0,
+     "score": 13.3,
      "signals": {
       "jsonld": 0,
-      "detail_links": 3,
-      "dates": 18
+      "detail_links": 4,
+      "dates": 12
      }
     }
    ],
@@ -254,11 +284,11 @@
     {
      "url": "https://www.eastfremantle.wa.gov.au/events/",
      "method": "html",
-     "score": 22.0,
+     "score": 18.7,
      "signals": {
       "jsonld": 0,
-      "detail_links": 14,
-      "dates": 28
+      "detail_links": 12,
+      "dates": 20
      }
     }
    ],
@@ -271,11 +301,40 @@
    "name": "City of Fremantle",
    "region": "metro",
    "homepage": "https://www.fremantle.wa.gov.au",
-   "sources": [],
-   "status": "no_events_page",
-   "notes": [
-    "No events page found; add one under pin: in councils.yaml"
+   "sources": [
+    {
+     "url": "https://events.humanitix.com/host/freolibrary",
+     "method": "html",
+     "score": 16.3,
+     "signals": {
+      "jsonld": 12,
+      "detail_links": 0,
+      "dates": 13
+     }
+    },
+    {
+     "url": "https://www.fremantle.wa.gov.au/arts-and-culture/whats-on/",
+     "method": "html",
+     "score": 13.0,
+     "signals": {
+      "jsonld": 0,
+      "detail_links": 6,
+      "dates": 6
+     }
+    },
+    {
+     "url": "https://events.humanitix.com/tuesday-book-club-term-1-4-2026-fremantle-library?hxchl=hex-pfl",
+     "method": "html",
+     "score": 6.3,
+     "signals": {
+      "jsonld": 1,
+      "detail_links": 1,
+      "dates": 21
+     }
+    }
    ],
+   "status": "ok",
+   "notes": [],
    "eventbrite": [],
    "final_url": "https://www.fremantle.wa.gov.au/"
   },
@@ -301,17 +360,17 @@
      "signals": {
       "jsonld": 0,
       "detail_links": 11,
-      "dates": 44
+      "dates": 39
      }
     },
     {
-     "url": "https://www.gosnells.wa.gov.au/Events-Directory/Libraries/Charity-Chums",
+     "url": "https://www.gosnells.wa.gov.au/Events-Directory/Libraries/Tech-Help/Tech-Help-Thornlie-Library",
      "method": "html",
-     "score": 16.0,
+     "score": 15.7,
      "signals": {
       "jsonld": 0,
       "detail_links": 11,
-      "dates": 25
+      "dates": 104
      }
     }
    ],
@@ -359,11 +418,11 @@
     {
      "url": "https://www.kalamunda.wa.gov.au/our-city/events-workshops/whats-on",
      "method": "html",
-     "score": 25.3,
+     "score": 24.7,
      "signals": {
       "jsonld": 0,
-      "detail_links": 13,
-      "dates": 146
+      "detail_links": 11,
+      "dates": 38
      }
     },
     {
@@ -372,20 +431,20 @@
      "score": 12.0,
      "signals": {
       "jsonld": 0,
-      "detail_links": 0,
-      "dates": 6
+      "detail_links": 1,
+      "dates": 5
      }
     },
     {
-     "url": "https://www.kalamunda.wa.gov.au/event-details/2026/11/05/libraries/the-stress-cascade--hormones--stress--and-heart-health",
+     "url": "https://www.kalamunda.wa.gov.au/event-details/2026/12/04/libraries/transwa-information-session",
      "method": "ical",
-     "score": 5.0,
+     "score": 4.7,
      "signals": {
       "jsonld": 0,
       "detail_links": 0,
-      "dates": 3
+      "dates": 2
      },
-     "ical_url": "https://www.kalamunda.wa.gov.au/Sitefinity/Public/Services/ICalanderService/file.ics/?id=56c02841-c84f-4ecc-9d54-3b0047e8a613&provider=&uiculture=en"
+     "ical_url": "https://www.kalamunda.wa.gov.au/Sitefinity/Public/Services/ICalanderService/file.ics/?id=3be8d39a-0052-495d-9a7b-574dced43bad&provider=&uiculture=en"
     }
    ],
    "status": "ok",
@@ -401,11 +460,11 @@
     {
      "url": "https://www.kwinana.wa.gov.au/city-life/things-to-do/major-events-1",
      "method": "html",
-     "score": 7.0,
+     "score": 6.0,
      "signals": {
       "jsonld": 0,
       "detail_links": 0,
-      "dates": 15
+      "dates": 12
      }
     }
    ],
@@ -422,31 +481,31 @@
     {
      "url": "https://www.melvillecity.com.au/things-to-do/arts-and-culture/programs-and-events",
      "method": "html",
-     "score": 21.0,
+     "score": 19.7,
      "signals": {
       "jsonld": 0,
       "detail_links": 11,
-      "dates": 10
+      "dates": 6
      }
     },
     {
      "url": "https://www.melvillecity.com.au/things-to-do/events/whats-on",
      "method": "html",
-     "score": 20.3,
+     "score": 19.0,
      "signals": {
       "jsonld": 0,
       "detail_links": 0,
-      "dates": 10
+      "dates": 6
      }
     },
     {
      "url": "https://www.melvillecity.com.au/things-to-do/events",
      "method": "html",
-     "score": 18.3,
+     "score": 17.0,
      "signals": {
       "jsonld": 0,
       "detail_links": 3,
-      "dates": 10
+      "dates": 6
      }
     }
    ],
@@ -459,11 +518,43 @@
    "name": "Town of Mosman Park",
    "region": "metro",
    "homepage": "https://www.mosmanpark.wa.gov.au",
-   "sources": [],
-   "status": "no_events_page",
-   "notes": [
-    "No events page found; add one under pin: in councils.yaml"
+   "sources": [
+    {
+     "url": "https://www.mosmanpark.wa.gov.au/events/",
+     "method": "ical",
+     "score": 18.3,
+     "signals": {
+      "jsonld": 1,
+      "detail_links": 7,
+      "dates": 3
+     },
+     "ical_url": "https://www.mosmanpark.wa.gov.au/events/?ical=1"
+    },
+    {
+     "url": "https://www.mosmanpark.wa.gov.au/event/citizenship-ceremony-and-citizen-of-the-year-awards/",
+     "method": "ical",
+     "score": 11.3,
+     "signals": {
+      "jsonld": 1,
+      "detail_links": 2,
+      "dates": 5
+     },
+     "ical_url": "https://www.mosmanpark.wa.gov.au/events/?ical=1"
+    },
+    {
+     "url": "https://www.mosmanpark.wa.gov.au/christmas-is-coming-to-mosman-park-with-a-free-outdoor-movie-event-this-december/",
+     "method": "ical",
+     "score": 9.0,
+     "signals": {
+      "jsonld": 0,
+      "detail_links": 1,
+      "dates": 2
+     },
+     "ical_url": "https://www.mosmanpark.wa.gov.au/events/?ical=1"
+    }
    ],
+   "status": "ok",
+   "notes": [],
    "eventbrite": [],
    "final_url": "https://www.mosmanpark.wa.gov.au/"
   },
@@ -478,7 +569,7 @@
      "score": 24.7,
      "signals": {
       "jsonld": 0,
-      "detail_links": 57,
+      "detail_links": 41,
       "dates": 2
      }
     }
@@ -500,7 +591,7 @@
      "signals": {
       "jsonld": 0,
       "detail_links": 18,
-      "dates": 48
+      "dates": 35
      }
     }
    ],
@@ -517,11 +608,11 @@
     {
      "url": "https://www.peppermintgrove.wa.gov.au/events/",
      "method": "html",
-     "score": 11.3,
+     "score": 10.7,
      "signals": {
       "jsonld": 0,
       "detail_links": 6,
-      "dates": 4
+      "dates": 2
      }
     },
     {
@@ -546,13 +637,33 @@
    "homepage": "https://www.perth.wa.gov.au",
    "sources": [
     {
-     "url": "https://perth.wa.gov.au/community/community-services-and-facilities/city-of-perth-library/events",
+     "url": "https://perth.wa.gov.au/community/community-services-and-facilities/city-of-perth-library/events-adult",
      "method": "html",
-     "score": 11.3,
+     "score": 4.7,
      "signals": {
       "jsonld": 0,
       "detail_links": 0,
-      "dates": 10
+      "dates": 8
+     }
+    },
+    {
+     "url": "https://perth.wa.gov.au/community/community-services-and-facilities/city-of-perth-library/childrens-events-and-information",
+     "method": "html",
+     "score": 4.3,
+     "signals": {
+      "jsonld": 0,
+      "detail_links": 0,
+      "dates": 7
+     }
+    },
+    {
+     "url": "https://perth.wa.gov.au/public-notices/road-closure---event---2026-alinta-energy-christmas-pageant---5-december-2026",
+     "method": "html",
+     "score": 3.7,
+     "signals": {
+      "jsonld": 0,
+      "detail_links": 0,
+      "dates": 5
      }
     }
    ],
@@ -602,30 +713,30 @@
     {
      "url": "https://southperth.wa.gov.au/discover/whats-on/events",
      "method": "html",
-     "score": 19.7,
+     "score": 18.0,
      "signals": {
       "jsonld": 0,
-      "detail_links": 15,
-      "dates": 11
+      "detail_links": 9,
+      "dates": 12
      }
     },
     {
      "url": "https://southperth.wa.gov.au/community/libraries/whats-on",
      "method": "html",
-     "score": 16.7,
+     "score": 15.3,
      "signals": {
       "jsonld": 0,
-      "detail_links": 9,
-      "dates": 8
+      "detail_links": 7,
+      "dates": 6
      }
     },
     {
      "url": "https://southperth.wa.gov.au/discover/whats-on",
      "method": "html",
-     "score": 10.3,
+     "score": 10.7,
      "signals": {
       "jsonld": 0,
-      "detail_links": 4,
+      "detail_links": 5,
       "dates": 0
      }
     }
@@ -641,33 +752,33 @@
    "homepage": "https://www.stirling.wa.gov.au",
    "sources": [
     {
-     "url": "https://www.stirling.wa.gov.au/attractions-and-recreation/arts-and-events/events-calendar",
-     "method": "html",
-     "score": 12.7,
-     "signals": {
-      "jsonld": 0,
-      "detail_links": 1,
-      "dates": 13
-     }
-    },
-    {
      "url": "https://www.stirling.wa.gov.au/attractions-and-recreation/arts-and-events/arts-in-our-city",
      "method": "html",
-     "score": 12.7,
+     "score": 15.0,
      "signals": {
       "jsonld": 0,
       "detail_links": 0,
+      "dates": 21
+     }
+    },
+    {
+     "url": "https://www.stirling.wa.gov.au/attractions-and-recreation/arts-and-events/events-calendar",
+     "method": "html",
+     "score": 13.0,
+     "signals": {
+      "jsonld": 0,
+      "detail_links": 1,
       "dates": 14
      }
     },
     {
      "url": "https://www.stirling.wa.gov.au/attractions-and-recreation/arts-and-events/events-in-our-city",
      "method": "html",
-     "score": 12.0,
+     "score": 11.3,
      "signals": {
       "jsonld": 0,
       "detail_links": 0,
-      "dates": 32
+      "dates": 28
      }
     }
    ],
@@ -702,6 +813,16 @@
       "detail_links": 4,
       "dates": 0
      }
+    },
+    {
+     "url": "https://www.swan.wa.gov.au/explore-and-do/events/tech-thursdays-help-sessions",
+     "method": "html",
+     "score": 10.0,
+     "signals": {
+      "jsonld": 0,
+      "detail_links": 0,
+      "dates": 24
+     }
     }
    ],
    "status": "ok",
@@ -720,28 +841,28 @@
      "score": 34.0,
      "signals": {
       "jsonld": 0,
-      "detail_links": 37,
-      "dates": 60
+      "detail_links": 33,
+      "dates": 56
      }
     },
     {
      "url": "https://www.victoriapark.wa.gov.au/community/events",
      "method": "html",
-     "score": 18.7,
+     "score": 15.7,
      "signals": {
       "jsonld": 0,
-      "detail_links": 11,
-      "dates": 3
+      "detail_links": 4,
+      "dates": 1
      }
     },
     {
      "url": "https://www.victoriapark.wa.gov.au/documents/events",
      "method": "html",
-     "score": 16.7,
+     "score": 15.7,
      "signals": {
       "jsonld": 0,
-      "detail_links": 8,
-      "dates": 0
+      "detail_links": 3,
+      "dates": 2
      }
     }
    ],
@@ -758,11 +879,11 @@
     {
      "url": "https://www.vincent.wa.gov.au/events/",
      "method": "html",
-     "score": 30.3,
+     "score": 30.0,
      "signals": {
       "jsonld": 0,
       "detail_links": 19,
-      "dates": 39
+      "dates": 29
      }
     }
    ],
@@ -777,33 +898,23 @@
    "homepage": "https://www.wanneroo.wa.gov.au",
    "sources": [
     {
-     "url": "https://www.wanneroo.wa.gov.au/events",
+     "url": "https://www.wanneroo.wa.gov.au/things-to-do/event-calendar/wanneroo-wonderland",
      "method": "html",
-     "score": 11.0,
+     "score": 5.0,
      "signals": {
       "jsonld": 0,
-      "detail_links": 9,
-      "dates": 0
+      "detail_links": 0,
+      "dates": 9
      }
     },
     {
-     "url": "https://www.wanneroo.wa.gov.au/info/20108/public_community_events",
-     "method": "html",
-     "score": 9.0,
-     "signals": {
-      "jsonld": 0,
-      "detail_links": 21,
-      "dates": 0
-     }
-    },
-    {
-     "url": "https://www.wanneroo.wa.gov.au/homepage/96/event_search",
+     "url": "https://www.wanneroo.wa.gov.au/things-to-do/event-calendar/alkimos-aquatic-recreation-centre",
      "method": "html",
      "score": 3.7,
      "signals": {
       "jsonld": 0,
-      "detail_links": 5,
-      "dates": 0
+      "detail_links": 0,
+      "dates": 5
      }
     }
    ],
@@ -820,11 +931,21 @@
     {
      "url": "https://www.mandurah.wa.gov.au/events-arts-heritage/get%20involved",
      "method": "html",
-     "score": 6.7,
+     "score": 6.3,
      "signals": {
       "jsonld": 0,
       "detail_links": 0,
-      "dates": 14
+      "dates": 13
+     }
+    },
+    {
+     "url": "https://www.mandurah.wa.gov.au/events-arts-heritage/museum",
+     "method": "html",
+     "score": 5.0,
+     "signals": {
+      "jsonld": 0,
+      "detail_links": 1,
+      "dates": 8
      }
     },
     {
@@ -851,11 +972,11 @@
     {
      "url": "https://www.murray.wa.gov.au/events/",
      "method": "html",
-     "score": 27.0,
+     "score": 27.3,
      "signals": {
       "jsonld": 0,
-      "detail_links": 27,
-      "dates": 30
+      "detail_links": 28,
+      "dates": 31
      }
     }
    ],
@@ -872,11 +993,11 @@
     {
      "url": "https://www.waroona.wa.gov.au/events/",
      "method": "html",
-     "score": 14.0,
+     "score": 16.3,
      "signals": {
       "jsonld": 0,
-      "detail_links": 8,
-      "dates": 10
+      "detail_links": 6,
+      "dates": 19
      }
     }
    ],
@@ -893,11 +1014,11 @@
     {
      "url": "https://www.boddington.wa.gov.au/events/",
      "method": "html",
-     "score": 22.0,
+     "score": 17.0,
      "signals": {
       "jsonld": 0,
-      "detail_links": 13,
-      "dates": 29
+      "detail_links": 8,
+      "dates": 19
      }
     }
    ],
