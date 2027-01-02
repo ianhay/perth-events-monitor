@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T10:07+08:00",
+ "generated": "2027-01-02T10:12+08:00",
  "sources": [
   {
    "source": "City of Armadale",
@@ -9,7 +9,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -21,7 +21,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -33,7 +33,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 31,
+   "zero_runs": 32,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -45,31 +45,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
-   "needs_attention": false,
-   "last_nonzero": null
-  },
-  {
-   "source": "Town of Cambridge",
-   "url": "https://www.cambridge.wa.gov.au/Discover/Whats-On/Storytime-at-Cambridge-Library-%5BThursdays%5D",
-   "method": "html",
-   "status": "empty",
-   "events": 0,
-   "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
-   "previous_events": 0,
-   "zero_runs": 31,
-   "needs_attention": false,
-   "last_nonzero": null
-  },
-  {
-   "source": "Town of Cambridge",
-   "url": "https://www.cambridge.wa.gov.au/Discover/Whats-On/Baby-Rhymetime-at-Cambridge-Library-%5BFridays%5D",
-   "method": "html",
-   "status": "empty",
-   "events": 0,
-   "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
-   "previous_events": 0,
-   "zero_runs": 31,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -81,7 +57,19 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
+   "needs_attention": false,
+   "last_nonzero": null
+  },
+  {
+   "source": "Town of Cambridge",
+   "url": "https://www.cambridge.wa.gov.au/Community/People-in-Our-Community/Young-People/Whats-On",
+   "method": "html",
+   "status": "empty",
+   "events": 0,
+   "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
+   "previous_events": null,
+   "zero_runs": 1,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -93,19 +81,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
-   "needs_attention": false,
-   "last_nonzero": null
-  },
-  {
-   "source": "City of Canning",
-   "url": "https://www.canning.wa.gov.au/things-to-do/events/major-events/",
-   "method": "html",
-   "status": "empty",
-   "events": 0,
-   "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
-   "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -117,7 +93,19 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
+   "needs_attention": false,
+   "last_nonzero": null
+  },
+  {
+   "source": "City of Canning",
+   "url": "https://www.canning.wa.gov.au/events/",
+   "method": "html",
+   "status": "empty",
+   "events": 0,
+   "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
+   "previous_events": null,
+   "zero_runs": 1,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -129,31 +117,31 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 31,
+   "zero_runs": 32,
    "needs_attention": false,
    "last_nonzero": null
   },
   {
    "source": "Town of Claremont",
-   "url": "https://www.claremont.wa.gov.au/places/bay-view-community-centre/what-s-on-at-the-centre/",
+   "url": "https://www.claremont.wa.gov.au/community/community-events/summer-school-holiday-program-2026-2027/",
    "method": "html",
    "status": "empty",
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
-   "previous_events": 0,
-   "zero_runs": 68,
+   "previous_events": null,
+   "zero_runs": 1,
    "needs_attention": false,
    "last_nonzero": null
   },
   {
    "source": "Town of Claremont",
-   "url": "https://www.claremont.wa.gov.au/places/bay-view-community-centre/library/kids-programs/",
+   "url": "https://www.claremont.wa.gov.au/community/community-events/seniors-week-2026-what-s-on-your-plate-eating-for-healthy-bones/",
    "method": "html",
    "status": "empty",
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
-   "previous_events": 0,
-   "zero_runs": 31,
+   "previous_events": null,
+   "zero_runs": 1,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -165,7 +153,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -177,7 +165,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -189,7 +177,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 67,
+   "zero_runs": 68,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -201,7 +189,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -213,7 +201,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -227,7 +215,7 @@
    "previous_events": 12,
    "zero_runs": 0,
    "needs_attention": false,
-   "last_nonzero": "2027-01-01"
+   "last_nonzero": "2027-01-02"
   },
   {
    "source": "City of Fremantle",
@@ -237,21 +225,21 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 31,
+   "zero_runs": 32,
    "needs_attention": false,
    "last_nonzero": null
   },
   {
    "source": "City of Fremantle",
-   "url": "https://events.humanitix.com/tuesday-book-club-term-1-4-2026-fremantle-library?hxchl=hex-pfl",
+   "url": "https://events.humanitix.com/copy-of-tuesday-book-club-term-1-4-2026-fremantle-library?hxchl=hex-pfl",
    "method": "html",
    "status": "ok",
    "events": 1,
    "detail": "",
-   "previous_events": 1,
+   "previous_events": null,
    "zero_runs": 0,
    "needs_attention": false,
-   "last_nonzero": "2027-01-01"
+   "last_nonzero": "2027-01-02"
   },
   {
    "source": "City of Gosnells",
@@ -261,7 +249,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -273,19 +261,19 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
   {
    "source": "City of Gosnells",
-   "url": "https://www.gosnells.wa.gov.au/Events-Directory/Libraries/Tech-Help/Tech-Help-Thornlie-Library",
+   "url": "https://www.gosnells.wa.gov.au/Events-Directory/Libraries/JPs/Justice-of-the-Peace-Gosnells-Library",
    "method": "html",
    "status": "empty",
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
-   "previous_events": 0,
-   "zero_runs": 31,
+   "previous_events": null,
+   "zero_runs": 1,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -297,7 +285,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -309,7 +297,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -321,7 +309,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -333,21 +321,21 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
   {
    "source": "City of Kalamunda",
-   "url": "https://www.kalamunda.wa.gov.au/event-details/2026/12/04/libraries/transwa-information-session",
+   "url": "https://www.kalamunda.wa.gov.au/event-details/2027/01/11/libraries/minibeast-sand-art",
    "method": "ical",
-   "status": "empty",
-   "events": 0,
+   "status": "ok",
+   "events": 1,
    "detail": "",
-   "previous_events": 0,
-   "zero_runs": 28,
-   "needs_attention": true,
-   "last_nonzero": "2026-12-04"
+   "previous_events": null,
+   "zero_runs": 0,
+   "needs_attention": false,
+   "last_nonzero": "2027-01-02"
   },
   {
    "source": "City of Kwinana",
@@ -357,7 +345,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -369,7 +357,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -381,7 +369,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -393,7 +381,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -407,7 +395,7 @@
    "previous_events": 2,
    "zero_runs": 0,
    "needs_attention": false,
-   "last_nonzero": "2027-01-01"
+   "last_nonzero": "2027-01-02"
   },
   {
    "source": "Town of Mosman Park",
@@ -419,19 +407,19 @@
    "previous_events": 2,
    "zero_runs": 0,
    "needs_attention": false,
-   "last_nonzero": "2027-01-01"
+   "last_nonzero": "2027-01-02"
   },
   {
    "source": "Town of Mosman Park",
-   "url": "https://www.mosmanpark.wa.gov.au/christmas-is-coming-to-mosman-park-with-a-free-outdoor-movie-event-this-december/",
+   "url": "https://www.mosmanpark.wa.gov.au/event/sunset-eats-28-february-2027/",
    "method": "ical",
    "status": "ok",
    "events": 2,
    "detail": "",
-   "previous_events": 2,
+   "previous_events": null,
    "zero_runs": 0,
    "needs_attention": false,
-   "last_nonzero": "2027-01-01"
+   "last_nonzero": "2027-01-02"
   },
   {
    "source": "Shire of Mundaring",
@@ -441,19 +429,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
-   "needs_attention": false,
-   "last_nonzero": null
-  },
-  {
-   "source": "City of Nedlands",
-   "url": "https://www.nedlands.wa.gov.au/events/",
-   "method": "html",
-   "status": "empty",
-   "events": 0,
-   "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
-   "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -465,7 +441,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -477,7 +453,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 67,
+   "zero_runs": 68,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -489,7 +465,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 31,
+   "zero_runs": 32,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -501,7 +477,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 31,
+   "zero_runs": 32,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -513,7 +489,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 31,
+   "zero_runs": 32,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -525,7 +501,19 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
+   "needs_attention": false,
+   "last_nonzero": null
+  },
+  {
+   "source": "City of Rockingham",
+   "url": "https://rockingham.wa.gov.au/events,-culture-and-tourism",
+   "method": "html",
+   "status": "empty",
+   "events": 0,
+   "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
+   "previous_events": null,
+   "zero_runs": 1,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -537,7 +525,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -549,31 +537,19 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 67,
+   "zero_runs": 68,
    "needs_attention": false,
    "last_nonzero": null
   },
   {
    "source": "City of South Perth",
-   "url": "https://southperth.wa.gov.au/discover/whats-on",
+   "url": "https://southperth.wa.gov.au/discover/whats-on/school-holidays",
    "method": "html",
    "status": "empty",
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
-   "previous_events": 0,
-   "zero_runs": 67,
-   "needs_attention": false,
-   "last_nonzero": null
-  },
-  {
-   "source": "City of Stirling",
-   "url": "https://www.stirling.wa.gov.au/attractions-and-recreation/arts-and-events/arts-in-our-city",
-   "method": "html",
-   "status": "empty",
-   "events": 0,
-   "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
-   "previous_events": 0,
-   "zero_runs": 68,
+   "previous_events": null,
+   "zero_runs": 1,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -585,19 +561,31 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
   {
    "source": "City of Stirling",
-   "url": "https://www.stirling.wa.gov.au/attractions-and-recreation/arts-and-events/events-in-our-city",
+   "url": "https://www.stirling.wa.gov.au/attractions-and-recreation/discover-stirling/what-s-on",
+   "method": "html",
+   "status": "empty",
+   "events": 0,
+   "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
+   "previous_events": null,
+   "zero_runs": 1,
+   "needs_attention": false,
+   "last_nonzero": null
+  },
+  {
+   "source": "City of Stirling",
+   "url": "https://www.stirling.wa.gov.au/attractions-and-recreation/arts-and-events/arts-in-our-city",
    "method": "html",
    "status": "empty",
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -609,25 +597,25 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
-   "last_nonzero": null
-  },
-  {
-   "source": "City of Swan",
-   "url": "https://www.swan.wa.gov.au/explore-and-do/events/tech-thursdays-help-sessions",
-   "method": "html",
-   "status": "error",
-   "events": 0,
-   "detail": "listing page could not be fetched",
-   "previous_events": 0,
-   "zero_runs": 31,
-   "needs_attention": true,
    "last_nonzero": null
   },
   {
    "source": "Town of Victoria Park",
    "url": "https://www.victoriapark.wa.gov.au/events/",
+   "method": "html",
+   "status": "empty",
+   "events": 0,
+   "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
+   "previous_events": 0,
+   "zero_runs": 69,
+   "needs_attention": false,
+   "last_nonzero": null
+  },
+  {
+   "source": "Town of Victoria Park",
+   "url": "https://www.victoriapark.wa.gov.au/documents/events",
    "method": "html",
    "status": "empty",
    "events": 0,
@@ -645,19 +633,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 67,
-   "needs_attention": false,
-   "last_nonzero": null
-  },
-  {
-   "source": "Town of Victoria Park",
-   "url": "https://www.victoriapark.wa.gov.au/documents/events",
-   "method": "html",
-   "status": "empty",
-   "events": 0,
-   "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
-   "previous_events": 0,
-   "zero_runs": 67,
+   "zero_runs": 68,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -669,31 +645,43 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 61,
+   "zero_runs": 62,
    "needs_attention": false,
    "last_nonzero": null
   },
   {
    "source": "City of Wanneroo",
-   "url": "https://www.wanneroo.wa.gov.au/things-to-do/event-calendar/wanneroo-wonderland",
+   "url": "https://www.wanneroo.wa.gov.au/things-to-do/event-calendar/llamas-in-the-library-storytime!",
    "method": "html",
    "status": "empty",
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
-   "previous_events": 0,
-   "zero_runs": 31,
+   "previous_events": null,
+   "zero_runs": 1,
    "needs_attention": false,
    "last_nonzero": null
   },
   {
    "source": "City of Wanneroo",
-   "url": "https://www.wanneroo.wa.gov.au/things-to-do/event-calendar/alkimos-aquatic-recreation-centre",
+   "url": "https://www.wanneroo.wa.gov.au/things-to-do/event-calendar/aqua-fun-day",
    "method": "html",
    "status": "empty",
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
-   "previous_events": 0,
-   "zero_runs": 31,
+   "previous_events": null,
+   "zero_runs": 1,
+   "needs_attention": false,
+   "last_nonzero": null
+  },
+  {
+   "source": "City of Wanneroo",
+   "url": "https://www.wanneroo.wa.gov.au/things-to-do/event-calendar/library-craft",
+   "method": "html",
+   "status": "empty",
+   "events": 0,
+   "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
+   "previous_events": null,
+   "zero_runs": 1,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -705,19 +693,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
-   "needs_attention": false,
-   "last_nonzero": null
-  },
-  {
-   "source": "City of Mandurah",
-   "url": "https://www.mandurah.wa.gov.au/events-arts-heritage/museum",
-   "method": "html",
-   "status": "empty",
-   "events": 0,
-   "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
-   "previous_events": 0,
-   "zero_runs": 31,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -729,7 +705,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -741,7 +717,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -753,7 +729,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -765,7 +741,7 @@
    "events": 0,
    "detail": "AI extraction waiting: no API key: add the GEMINI_API_KEY repository secret",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   },
@@ -776,13 +752,14 @@
    "status": "skipped",
    "detail": "EVENTBRITE_TOKEN secret not set",
    "previous_events": 0,
-   "zero_runs": 68,
+   "zero_runs": 69,
    "needs_attention": false,
    "last_nonzero": null
   }
  ],
  "councils_without_sources": [
   "City of Bayswater",
+  "City of Nedlands",
   "Shire of Serpentine Jarrahdale",
   "City of Subiaco"
  ],
